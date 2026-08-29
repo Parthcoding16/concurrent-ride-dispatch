@@ -1,0 +1,17 @@
+# Compiled application binaries
+bin/
+*.o
+*.out
+
+# Test logs
+.test_logs/
+*.log
+
+# OS/IDE generated files
+.DS_Store
+.vscode/
+.idea/
+
+# Application data files
+# data/trip_history.txt
+# data/users.dat
